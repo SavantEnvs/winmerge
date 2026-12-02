@@ -1,0 +1,3 @@
+#include <stdio.h>
+/* multi
+ line */ int main(void) { const char *s = "a\"b"; return 'x'; } // c
