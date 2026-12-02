@@ -1,0 +1,2 @@
+-SELECT a, 's' FROM t -- c
+/* x */ WHERE b = 1;

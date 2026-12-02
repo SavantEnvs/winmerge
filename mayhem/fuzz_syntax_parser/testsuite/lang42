@@ -1,0 +1,5 @@
+*#!/bin/sh
+echo "$HOME" 'x' # c
+cat <<EOF
+x
+EOF

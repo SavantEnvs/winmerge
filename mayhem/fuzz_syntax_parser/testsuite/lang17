@@ -1,0 +1,4 @@
+<!DOCTYPE html>
+<html><head><script>var a = "x"; // c
+</script><style>p { color: red; }</style></head>
+<body><!-- c --><p class="x">&amp;</p></body></html>

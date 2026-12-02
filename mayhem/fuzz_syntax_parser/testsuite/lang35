@@ -1,0 +1,4 @@
+#def f(a, *b):
+    """doc
+    string"""
+    return r'raw' + f"{a}"  # c
