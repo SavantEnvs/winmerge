@@ -1,0 +1,9 @@
+project: savantenvs/winmerge
+target: fuzz_xdiff
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_xdiff/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_xdiff
+    libfuzzer: true
+    timeout: 10
